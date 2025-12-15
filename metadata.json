@@ -1,0 +1,7 @@
+{
+  "name": "Grand Luxury Tree - XMAS Edition",
+  "description": "Interactive 3D Christmas Tree with Hand Gestures (OK for Focus, Victory for Gallery), UI toggle, and Star Topper.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
